@@ -23,7 +23,7 @@ const translations = {
     rule_9: "Promozioni, retrocessioni ed espulsioni sono ad insindacabile giudizio del capogilda e degli ufficiali, riferendo in merito alla ricezione e alla comprensione del messaggio.",
     rule_10: "Motivi rilevanti di retrocessione ed espulsione sono, ad esempio: mancato accesso per oltre 7 giorni senza preavviso, violazione delle regole della Community, violazione delle regole imposte dal re, violazione di questo regolamento, comportamento inappropriato, indecoroso o comunque tale da danneggiare la reputazione dell'Alleanza.",
     rule_11: "Il capogilda è l'unico autorizzato a eseguire promozioni, retrocessioni ed espulsioni di giocatori. Questi può eventualmente delegare i suoi ufficiali.",
-    rule_12: "Per qualsiasi questione di rilievo, l'ultima decisione spetta al capogilda.",
+    rule_12: "Per qualsiasi questione di rilievo, non già esaustivamente regolamentata, l'ultima decisione spetta al capogilda.",
 
     title_tips: "Metron - Consigli di gioco",
     heading_tips: "Consigli di gioco",
@@ -69,7 +69,7 @@ const translations = {
     rule_9: "Promotions, demotions, and expulsions are at the sole discretion of the guild leader and officers, with confirmation of receipt and understanding of the message.",
     rule_10: "Significant grounds for demotion and expulsion include, for example: being offline for more than 7 days without notice, violating Community rules, violating the king's rules, violating these rules, or inappropriate, indecent behavior that may harm the alliance's reputation.",
     rule_11: "The guild leader is the only one authorized to carry out player promotions, demotions, and expulsions, and may delegate their officers.",
-    rule_12: "For any major issue, the final decision rests with the guild leader.",
+    rule_12: "For any major issue, not alredy well-settled by those rules, the final decision rests with the guild leader.",
 
     title_tips: "Metron - Game Tips",
     heading_tips: "Game Tips",
