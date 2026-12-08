@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title_drivers">Metron - Cocchieri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="it">IT</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="es">ES</button>
+      <button class="lang-btn" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="de">DE</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+    </div>
+
+    <header class="site-header">
+      <img src="logo-banner.png" alt="Logo Alleanza Metron" class="logo-banner">
+    </header>
+
+    <nav class="navbar">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="regolamento.html" data-i18n="nav_rules">Regolamento dell'alleanza</a>
+      <a href="cocchieri.html" data-i18n="nav_drivers">Cocchieri</a>
+      <a href="consigli.html" data-i18n="nav_tips">Consigli di gioco</a>
+      <a href="esperti.html" data-i18n="nav_experts">Contributi dai nostri esperti</a>
+    </nav>
+
+    <main class="content-box">
+      <h1 data-i18n="heading_drivers">Cocchieri</h1>
+      <ol id="drivers-list" class="rules-list" translate="no"></ol>
+      <p id="drivers-status" style="display:none; text-align:center; margin-top:15px; color:#d4af37;"></p>
+    </main>
+  </div>
+
+  <footer data-i18n="footer">
+    Alleanza Metron &copy; 2026
+  </footer>
+
+  <script src="lang.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const listEl = document.getElementById("drivers-list");
+      const statusEl = document.getElementById("drivers-status");
+
+      fetch("cocchieri.txt", { cache: "no-store" })
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error("Impossibile caricare cocchieri.txt");
+          }
+          return response.text();
+        })
+        .then((text) => {
+          const lines = text
+            .split(/\r?\n/)
+            .map((line) => line.trim())
+            .filter((line) => line.length > 0);
+
+          listEl.innerHTML = "";
+
+          lines.forEach((line) => {
+            const li = document.createElement("li");
+            const sepIndex = line.indexOf("|");
+
+            if (sepIndex !== -1) {
+              const datePart = line.slice(0, sepIndex).trim();
+              const descPart = line.slice(sepIndex + 1).trim();
+
+              const dateSpan = document.createElement("strong");
+              dateSpan.textContent = datePart;
+              dateSpan.style.color = "#e5be67";
+              dateSpan.style.marginRight = "10px";
+
+              const descSpan = document.createElement("span");
+              descSpan.textContent = descPart;
+
+              li.appendChild(dateSpan);
+              li.appendChild(descSpan);
+            } else {
+              li.textContent = line;
+            }
+
+            listEl.appendChild(li);
+          });
+        })
+        .catch(() => {
+          statusEl.style.display = "block";
+          statusEl.textContent =
+            "Impossibile leggere cocchieri.txt in locale (file://). Apri il sito tramite un server locale (es. Live Server) o pubblicalo online per caricare i dati da cocchieri.txt.";
+        });
+    });
+  </script>
+</body>
+</html>[cite: 35]
