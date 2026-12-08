@@ -1,15 +1,20 @@
-08/12/2026 | Dott.saa
-09/12/2026 | Zanzeus
-10/12/2026 | Badamoto
-11/12/2026 | Ziupa
-12/12/2026 | McCoy
-13/12/2026 | [Punto 6 cocchieri da inserire]
-14/12/2026 | [Punto 7 cocchieri da inserire]
-15/12/2026 | [Punto 8 cocchieri da inserire]
-16/12/2026 | [Punto 9 cocchieri da inserire]
-17/12/2026 | [Punto 10 cocchieri da inserire]
-18/12/2026 | [Punto 11 cocchieri da inserire]
-19/12/2026 | [Punto 12 cocchieri da inserire]
-20/12/2026 | [Punto 13 cocchieri da inserire]
-21/12/2026 | [Punto 14 cocchieri da inserire]
-22/12/2026 | [Punto 15 cocchieri da inserire]
+08/12/2026 | Badamoto
+09/12/2026 | Fezzy 
+10/12/2026 | Zanzeus
+11/12/2026 | Dott.saa
+12/12/2026 | Ziupa
+13/12/2026 | McCoy
+14/12/2026 | Andreea
+15/12/2026 | Frustone
+16/12/2026 | Mork
+17/12/2026 | Morpheus
+18/12/2026 | Mijuuki
+19/12/2026 | Mony
+20/12/2026 | Darsaadi
+21/12/2026 | Jess
+22/12/2026 | Cesi
+23/12/2026 |Pauw
+24/12/2026 |Nena
+25/12/2026 |Dottserafina
+26/12/2026 |Gjackpot
+27/12/2026 |Alebear
