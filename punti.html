@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title_points">Metron - Quando accumulare punti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="it">IT</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="es">ES</button>
+      <button class="lang-btn" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="de">DE</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+    </div>
+
+    <header class="site-header">
+      <img src="logo-banner.png" alt="Logo Alleanza Metron" class="logo-banner">
+    </header>
+
+    <nav class="navbar">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="regolamento.html" data-i18n="nav_rules">Regolamento dell'alleanza</a>
+      <a href="cocchieri.html" data-i18n="nav_drivers">Cocchieri</a>
+      <a href="consigli.html" data-i18n="nav_tips">Consigli di gioco</a>
+      <a href="esperti.html" data-i18n="nav_experts">Contributi dai nostri esperti</a>
+      <a href="commenti.html" data-i18n="nav_comments" style="display:none;">Commenti</a>
+      <a href="riservata.html" class="active" data-i18n="nav_reserved">Area riservata</a>
+    </nav>
+
+    <main class="content-box">
+      <h1 data-i18n="heading_points">Quando accumulare punti</h1>
+
+      <div id="points-locked" class="lock-box">
+        <p data-i18n="reserved_intro">Inserisci la password dell'alleanza per accedere ai contenuti riservati.</p>
+        <a href="riservata.html" class="btn-gold" data-i18n="btn_unlock">Accedi</a>
+      </div>
+
+      <div id="points-content" style="display:none;">
+        <div class="points-card">
+          <p data-i18n="points_p1">L’accumulo di punti si articola attraverso due cicli, il duello dell’alleanza su base settimanale e la battaglia per la sopravvivenza con un periodo di 20 ore, condividendo una parte delle risorse richieste. Questo significa che, utilizzando una sola risorsa (es. antitossina) in un momento ben preciso è possibile ottenere punti sia per l’uno che per l’altro.</p>
+          <p data-i18n="points_p2">Pianificare quindi le attività permette di ottimizzare le risorse e guadagnare più ricomense.</p>
+        </div>
+
+        <div class="points-table-wrap" translate="no">
+          <table class="points-table">
+            <thead>
+              <tr>
+                <th colspan="3">duello tra alleanze</th>
+                <th colspan="4">battaglia di sopravvivenza</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- LUNEDÌ -->
+              <tr>
+                <td class="day-cell" rowspan="9">lunedì: potenzia il corvo</td>
+                <td>1 frammento epigrafe</td>
+                <td class="pts-cell">2.250</td>
+                <td class="slot-cell" rowspan="2">03:00 - 07:00</td>
+                <td class="topic-cell" rowspan="2">eroi</td>
+                <td>recluta eroe</td>
+                <td class="pts-cell">400</td>
+              </tr>
+              <tr>
+                <td>660 antitossina</td>
+                <td class="pts-cell">2</td>
+                <td>consuma 1950 antitossina</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">missione falco</td>
+                <td class="pts-cell hl-blue">23.500</td>
+                <td class="slot-cell" rowspan="2">07:00 - 11:00</td>
+                <td class="topic-cell" rowspan="2">territorio</td>
+                <td>acc. costruzione</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">1 essenza corvina</td>
+                <td class="pts-cell hl-blue">5.000</td>
+                <td>pot. edifici</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">1 vigore</td>
+                <td class="pts-cell hl-blue">300</td>
+                <td class="slot-cell" rowspan="2">11:00 - 15:00</td>
+                <td class="topic-cell" rowspan="2">soldati</td>
+                <td>acc. allenamento</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">1 frutto corvino</td>
+                <td class="pts-cell hl-blue">6</td>
+                <td>addestra soldato livello 7 ①</td>
+                <td class="pts-cell">22</td>
+              </tr>
+              <tr>
+                <td>100 grano</td>
+                <td class="pts-cell">10</td>
+                <td class="slot-cell" rowspan="2">15:00 - 19:00</td>
+                <td class="topic-cell" rowspan="2">tecnologia</td>
+                <td>acc. ricerca</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td>100 legna</td>
+                <td class="pts-cell">10</td>
+                <td>potenza tecnologica ②</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td>60 erbe</td>
+                <td class="pts-cell">10</td>
+                <td class="slot-cell hl-blue" rowspan="2">19:00 - 23:00</td>
+                <td class="topic-cell hl-blue" rowspan="2">corvo</td>
+                <td class="hl-blue">10 frutti corvini</td>
+                <td class="pts-cell hl-blue">1</td>
+              </tr>
+              <tr>
+                <td class="day-cell" rowspan="1"></td>
+                <td></td>
+                <td></td>
+                <td class="hl-blue">1 vigore</td>
+                <td class="pts-cell hl-blue">100</td>
+              </tr>
+              <tr>
+                <td class="day-cell" rowspan="2"></td>
+                <td></td>
+                <td></td>
+                <td class="slot-cell" rowspan="2">23:00 - 03:00</td>
+                <td class="topic-cell" rowspan="2">eroi</td>
+                <td>recluta eroe</td>
+                <td class="pts-cell">400</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>consuma 1950 antitossina</td>
+                <td class="pts-cell">1</td>
+              </tr>
+
+              <!-- MARTEDÌ -->
+              <tr>
+                <td class="day-cell" rowspan="12">martedì: sviluppo del territorio</td>
+                <td class="hl-blue">acceleratore di costruzione</td>
+                <td class="pts-cell hl-blue">115</td>
+                <td class="slot-cell" rowspan="2">03:00 - 07:00</td>
+                <td class="topic-cell" rowspan="2">territorio</td>
+                <td>acc. costruzione</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">potenza edifici</td>
+                <td class="pts-cell hl-blue">21</td>
+                <td>pot. edifici</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">operazione segreta UR</td>
+                <td class="pts-cell hl-blue">153.750</td>
+                <td class="slot-cell" rowspan="2">07:00 - 11:00</td>
+                <td class="topic-cell" rowspan="2">soldati</td>
+                <td>acc. allenamento</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">carovana UR</td>
+                <td class="pts-cell hl-blue">200.000</td>
+                <td>addestra soldato livello 7</td>
+                <td class="pts-cell">22</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">recluta superstite ③</td>
+                <td class="pts-cell hl-blue">3.000</td>
+                <td class="slot-cell" rowspan="2">11:00 - 15:00</td>
+                <td class="topic-cell" rowspan="2">tecnologia</td>
+                <td>acc. ricerca</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>potenza tecnologica</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td class="slot-cell" rowspan="2">15:00 - 19:00</td>
+                <td class="topic-cell" rowspan="2">corvo</td>
+                <td>10 frutti corvini</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>1 vigore</td>
+                <td class="pts-cell">100</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td class="slot-cell" rowspan="2">19:00 - 23:00</td>
+                <td class="topic-cell" rowspan="2">eroi</td>
+                <td>recluta eroe</td>
+                <td class="pts-cell">400</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>consuma 1950 antitossina</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td class="slot-cell hl-blue" rowspan="2">23:00 - 03:00</td>
+                <td class="topic-cell hl-blue" rowspan="2">territorio</td>
+                <td class="hl-blue">acc. costruzione</td>
+                <td class="pts-cell hl-blue">10</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td class="hl-blue">pot. edifici</td>
+                <td class="pts-cell hl-blue">1</td>
+              </tr>
+
+              <!-- MERCOLEDÌ -->
+              <tr>
+                <td class="day-cell" rowspan="12">mercoledì: ricerca tecnologica</td>
+                <td>forziere equip. corvo liv.1</td>
+                <td class="pts-cell">2.200</td>
+                <td class="slot-cell" rowspan="2">03:00 - 07:00</td>
+                <td class="topic-cell" rowspan="2">soldati</td>
+                <td>acc. allenamento</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td>forziere equip. corvo liv.2</td>
+                <td class="pts-cell">6.600</td>
+                <td>addestra soldato livello 7</td>
+                <td class="pts-cell">22</td>
+              </tr>
+              <tr>
+                <td>forziere equip. corvo liv.3</td>
+                <td class="pts-cell">20.000</td>
+                <td class="slot-cell hl-blue" rowspan="2">07:00 - 11:00</td>
+                <td class="topic-cell hl-blue" rowspan="2">tecnologia</td>
+                <td class="hl-blue">acc. ricerca</td>
+                <td class="pts-cell hl-blue">10</td>
+              </tr>
+              <tr>
+                <td>forziere equip. corvo liv.4</td>
+                <td class="pts-cell">60.000</td>
+                <td class="hl-blue">potenza tecnologica</td>
+                <td class="pts-cell hl-blue">1</td>
+              </tr>
+              <tr>
+                <td>forziere equip. corvo liv.5</td>
+                <td class="pts-cell">180.000</td>
+                <td class="slot-cell hl-pink" rowspan="2">11:00 - 15:00</td>
+                <td class="topic-cell hl-pink" rowspan="2">corvo</td>
+                <td class="hl-pink">10 frutti corvini</td>
+                <td class="pts-cell hl-pink">1</td>
+              </tr>
+              <tr>
+                <td>forziere equip. corvo liv.6</td>
+                <td class="pts-cell">540.000</td>
+                <td class="hl-pink">1 vigore</td>
+                <td class="pts-cell hl-pink">100</td>
+              </tr>
+              <tr>
+                <td>forziere equip. corvo liv.7</td>
+                <td class="pts-cell">1.620.000</td>
+                <td class="slot-cell" rowspan="2">15:00 - 19:00</td>
+                <td class="topic-cell" rowspan="2">eroi</td>
+                <td>recluta eroe</td>
+                <td class="pts-cell">400</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">acceleratore ricerca 1min</td>
+                <td class="pts-cell hl-blue">115</td>
+                <td>consuma 1950 antitossina</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">potenza tecnologica +1</td>
+                <td class="pts-cell hl-blue">21</td>
+                <td class="slot-cell" rowspan="2">19:00 - 23:00</td>
+                <td class="topic-cell" rowspan="2">territorio</td>
+                <td>acc. costruzione</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">pergamena di studio</td>
+                <td class="pts-cell hl-blue">600</td>
+                <td>pot. edifici</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td class="hl-pink" rowspan="2">missione del falco</td>
+                <td class="pts-cell hl-pink" rowspan="2">23.500</td>
+                <td class="slot-cell" rowspan="2">23:00 - 03:00</td>
+                <td class="topic-cell" rowspan="2">soldati</td>
+                <td>acc. allenamento</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td>addestra soldato livello 7</td>
+                <td class="pts-cell">22</td>
+              </tr>
+
+              <!-- GIOVEDÌ -->
+              <tr>
+                <td class="day-cell" rowspan="10">giovedì: potenzia l'eroe</td>
+                <td class="hl-blue">recluta eroe</td>
+                <td class="pts-cell hl-blue">3.450</td>
+                <td class="slot-cell" rowspan="2">03:00 - 07:00</td>
+                <td class="topic-cell" rowspan="2">tecnologia</td>
+                <td>acc. ricerca</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">usa 660 antitossina</td>
+                <td class="pts-cell hl-blue">2</td>
+                <td>potenza tecnologica</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td>frammento eroe UR</td>
+                <td class="pts-cell">20.000</td>
+                <td class="slot-cell" rowspan="2">07:00 - 11:00</td>
+                <td class="topic-cell" rowspan="2">corvo</td>
+                <td>10 frutti corvini</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td>frammento eroe SSR</td>
+                <td class="pts-cell">7.000</td>
+                <td>1 vigore</td>
+                <td class="pts-cell">100</td>
+              </tr>
+              <tr>
+                <td>frammento eroe SR</td>
+                <td class="pts-cell">2.000</td>
+                <td class="slot-cell hl-blue" rowspan="2">11:00 - 15:00</td>
+                <td class="topic-cell hl-blue" rowspan="2">eroi</td>
+                <td class="hl-blue">recluta eroe</td>
+                <td class="pts-cell hl-blue">400</td>
+              </tr>
+              <tr>
+                <td>distintivo abilità</td>
+                <td class="pts-cell">20</td>
+                <td class="hl-blue">consuma 1950 antitossina</td>
+                <td class="pts-cell hl-blue">1</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td class="slot-cell" rowspan="2">15:00 - 19:00</td>
+                <td class="topic-cell" rowspan="2">territorio</td>
+                <td>acc. costruzione</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>pot. edifici</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td class="slot-cell" rowspan="2">19:00 - 23:00</td>
+                <td class="topic-cell" rowspan="2">soldati</td>
+                <td>acc. allenamento</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td>addestra soldato livello 7</td>
+                <td class="pts-cell">22</td>
+              </tr>
+              <tr>
+                <td class="day-cell" rowspan="1"></td>
+                <td></td>
+                <td></td>
+                <td class="slot-cell" rowspan="2">23:00 - 03:00</td>
+                <td class="topic-cell" rowspan="2">tecnologia</td>
+                <td>acc. ricerca</td>
+                <td class="pts-cell">10</td>
+              </tr>
+              <tr>
+                <td class="day-cell" rowspan="1"></td>
+                <td></td>
+                <td></td>
+                <td>potenza tecnologica</td>
+                <td class="pts-cell">1</td>
+              </tr>
+
+              <!-- VENERDÌ -->
+              <tr>
+                <td class="day-cell" rowspan="12">venerdì: addestra i soldati</td>
+                <td class="hl-blue">addestra 1 soldato liv. 5</td>
+                <td class="pts-cell hl-blue">138</td>
+                <td class="slot-cell hl-pink" rowspan="2">03:00 - 07:00</td>
+                <td class="topic-cell hl-pink" rowspan="2">corvo</td>
+                <td class="hl-pink">10 frutti corvini</td>
+                <td class="pts-cell hl-pink">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">addestra 1 soldato liv. 6</td>
+                <td class="pts-cell hl-blue">161</td>
+                <td class="hl-pink">1 vigore</td>
+                <td class="pts-cell hl-pink">100</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">addestra 1 soldato liv. 7</td>
+                <td class="pts-cell hl-blue">184</td>
+                <td class="slot-cell" rowspan="2">07:00 - 11:00</td>
+                <td class="topic-cell" rowspan="2">eroi</td>
+                <td>recluta eroe</td>
+                <td class="pts-cell">400</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">addestra 1 soldato liv. 8</td>
+                <td class="pts-cell hl-blue">207</td>
+                <td>consuma 1950 antitossina</td>
+                <td class="pts-cell">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">addestra 1 soldato liv. 9</td>
+                <td class="pts-cell hl-blue">230</td>
+                <td class="slot-cell hl-blue" rowspan="2">11:00 - 15:00</td>
+                <td class="topic-cell hl-blue" rowspan="2">territorio</td>
+                <td class="hl-blue">acc. costruzione</td>
+                <td class="pts-cell hl-blue">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">addestra 1 soldato liv. 10</td>
+                <td class="pts-cell hl-blue">253</td>
+                <td class="hl-blue">pot. edifici</td>
+                <td class="pts-cell hl-blue">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">acceleratore allenamento 1 mir</td>
+                <td class="pts-cell hl-blue">115</td>
+                <td class="slot-cell hl-blue" rowspan="2">15:00 - 19:00</td>
+                <td class="topic-cell hl-blue" rowspan="2">soldati</td>
+                <td class="hl-blue">acc. allenamento</td>
+                <td class="pts-cell hl-blue">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">acceleratore costruzione 1 min</td>
+                <td class="pts-cell hl-blue">115</td>
+                <td class="hl-blue">addestra soldato livello 7</td>
+                <td class="pts-cell hl-blue">22</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">acceleratore ricerca 1 min</td>
+                <td class="pts-cell hl-blue">115</td>
+                <td class="slot-cell hl-blue" rowspan="2">19:00 - 23:00</td>
+                <td class="topic-cell hl-blue" rowspan="2">tecnologia</td>
+                <td class="hl-blue">acc. ricerca</td>
+                <td class="pts-cell hl-blue">10</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">potenza edifici</td>
+                <td class="pts-cell hl-blue">21</td>
+                <td class="hl-blue">potenza tecnologica</td>
+                <td class="pts-cell hl-blue">1</td>
+              </tr>
+              <tr>
+                <td class="hl-blue">potenza tecnologica +1</td>
+                <td class="pts-cell hl-blue">21</td>
+                <td class="slot-cell hl-pink" rowspan="2">23:00 - 03:00</td>
+                <td class="topic-cell hl-pink" rowspan="2">corvo</td>
+                <td class="hl-pink">10 frutti corvini</td>
+                <td class="pts-cell hl-pink">1</td>
+              </tr>
+              <tr>
+                <td class="hl-pink">missione del falco</td>
+                <td class="pts-cell hl-pink">23.500</td>
+                <td class="hl-pink">1 vigore</td>
+                <td class="pts-cell hl-pink">100</td>
+              </tr>
+
+              <!-- NOTE -->
+              <tr>
+                <td class="note-label" rowspan="3">note</td>
+                <td class="note-label">①</td>
+                <td colspan="5">i punti dei soldati vengono assegnati quando parte l'addestramento</td>
+              </tr>
+              <tr>
+                <td class="note-label">②</td>
+                <td colspan="5">i punti ricerca vengono assegnati quando si riscuote la ricerca</td>
+              </tr>
+              <tr>
+                <td class="note-label">③</td>
+                <td colspan="5">i superstiti reclutati nel santuario non contribuiscono al fine di raccogliere punti</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer data-i18n="footer">
+    Alleanza Metron &copy; 2026
+  </footer>
+
+  <script src="lang.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      let unlocked = false;
+      try {
+        unlocked = sessionStorage.getItem("metron_reserved_unlocked") === "1";
+      } catch (e) {}
+
+      document.getElementById("points-locked").style.display = unlocked ? "none" : "block";
+      document.getElementById("points-content").style.display = unlocked ? "block" : "none";
+    });
+  </script>
+</body>
+</html>
+```[cite: 19, 20]
+
+*(Nota: se su qualche riga la combinazione di `rowspan` ti sembra sfalsata rispetto all'immagine, fammelo notare indicando il giorno e la riga così sistemo subito l'allineamento.)*

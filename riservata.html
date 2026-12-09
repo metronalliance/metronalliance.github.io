@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title_reserved">Metron - Area riservata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="it">IT</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="es">ES</button>
+      <button class="lang-btn" data-lang="fr">FR</button>
+      <button class="lang-btn" data-lang="de">DE</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+    </div>
+
+    <header class="site-header">
+      <img src="logo-banner.png" alt="Logo Alleanza Metron" class="logo-banner">
+    </header>
+
+    <nav class="navbar">
+      <a href="index.html" data-i18n="nav_home">Home</a>
+      <a href="regolamento.html" data-i18n="nav_rules">Regolamento dell'alleanza</a>
+      <a href="cocchieri.html" data-i18n="nav_drivers">Cocchieri</a>
+      <a href="consigli.html" data-i18n="nav_tips">Consigli di gioco</a>
+      <a href="esperti.html" data-i18n="nav_experts">Contributi dai nostri esperti</a>
+      <a href="commenti.html" data-i18n="nav_comments" style="display:none;">Commenti</a>
+      <a href="riservata.html" class="active" data-i18n="nav_reserved">Area riservata</a>
+    </nav>
+
+    <main class="content-box">
+      <h1 data-i18n="heading_reserved">Area riservata</h1>
+
+      <div id="login-panel" class="lock-box">
+        <p data-i18n="reserved_intro">Inserisci la password dell'alleanza per accedere ai contenuti riservati.</p>
+        <form id="password-form">
+          <div class="form-group">
+            <label for="reserved-password" data-i18n="label_password">Password</label>
+            <input
+              type="password"
+              id="reserved-password"
+              class="input-field"
+              data-i18n-placeholder="placeholder_password"
+              placeholder="Inserisci password"
+              autocomplete="off"
+            >
+          </div>
+          <button type="submit" class="btn-gold" data-i18n="btn_unlock">Accedi</button>
+          <p id="password-error" class="error-msg" style="display:none;" data-i18n="wrong_password">Password non valida. Riprova.</p>
+        </form>
+      </div>
+
+      <div id="unlocked-panel" style="display:none; max-width:820px; margin:0 auto;">
+        <div class="reserved-menu">
+          <p data-i18n="reserved_welcome">Accesso sbloccato. Seleziona una sezione riservata:</p>
+          <button type="button" id="lock-btn" class="btn-secondary" data-i18n="btn_lock">Blocca area</button>
+        </div>
+        <a href="punti.html" class="btn-gold" data-i18n="link_points">Quando accumulare punti</a>
+      </div>
+    </main>
+  </div>
+
+  <footer data-i18n="footer">
+    Alleanza Metron &copy; 2026
+  </footer>
+
+  <script src="lang.js"></script>
+  <script>
+    const RESERVED_KEY = "metron_reserved_unlocked";
+    const EXPECTED_PASSWORD = "Metron2026";
+
+    function updateReservedView() {
+      let unlocked = false;
+      try {
+        unlocked = sessionStorage.getItem(RESERVED_KEY) === "1";
+      } catch (e) {}
+
+      document.getElementById("login-panel").style.display = unlocked ? "none" : "block";
+      document.getElementById("unlocked-panel").style.display = unlocked ? "block" : "none";
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      updateReservedView();
+
+      const form = document.getElementById("password-form");
+      const input = document.getElementById("reserved-password");
+      const errorEl = document.getElementById("password-error");
+      const lockBtn = document.getElementById("lock-btn");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (input.value === EXPECTED_PASSWORD) {
+          errorEl.style.display = "none";
+          try {
+            sessionStorage.setItem(RESERVED_KEY, "1");
+          } catch (err) {}
+          input.value = "";
+          updateReservedView();
+        } else {
+          errorEl.style.display = "block";
+        }
+      });
+
+      lockBtn.addEventListener("click", () => {
+        try {
+          sessionStorage.removeItem(RESERVED_KEY);
+        } catch (err) {}
+        updateReservedView();
+      });
+    });
+  </script>
+</body>
+</html>
