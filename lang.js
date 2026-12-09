@@ -489,6 +489,3 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
-```[cite: 21]
-
-Ricordati di aggiungere anche il decimo elemento `<li data-i18n="tip_10">...</li>` in `consigli.html` se non lo avevi già inserito!
