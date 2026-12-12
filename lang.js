@@ -501,3 +501,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+```[cite: 12]
+
+Hai notato qualche punto in particolare in cui la traduzione ti sembra imprecisa o da riformulare?
