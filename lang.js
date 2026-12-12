@@ -462,6 +462,20 @@ const translations = {
   }
 };
 
+function centerActiveNavLink() {
+  const navbar = document.querySelector(".navbar");
+  const activeLink = document.querySelector(".navbar a.active");
+  if (!navbar || !activeLink) return;
+
+  const targetScrollLeft =
+    activeLink.offsetLeft - navbar.clientWidth / 2 + activeLink.offsetWidth / 2;
+
+  navbar.scrollTo({
+    left: Math.max(0, targetScrollLeft),
+    behavior: "auto"
+  });
+}
+
 function setLanguage(lang) {
   if (!translations[lang]) lang = "it";
   try {
@@ -486,6 +500,8 @@ function setLanguage(lang) {
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
   });
+
+  centerActiveNavLink();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -500,7 +516,6 @@ document.addEventListener("DOMContentLoaded", () => {
       setLanguage(btn.getAttribute("data-lang"));
     });
   });
-});
-```[cite: 12]
 
-Hai notato qualche punto in particolare in cui la traduzione ti sembra imprecisa o da riformulare?
+  window.addEventListener("load", centerActiveNavLink);
+});
