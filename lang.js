@@ -5,6 +5,7 @@ const translations = {
     nav_tips: "Consigli di gioco",
     nav_experts: "Contributi dai nostri esperti",
     nav_drivers: "Cocchieri",
+    nav_tools: "Strumenti",
     nav_comments: "Commenti",
     nav_reserved: "Area riservata",
     footer: "Alleanza Metron © 2026",
@@ -25,7 +26,7 @@ const translations = {
     rule_9: "Promozioni, retrocessioni ed espulsioni sono ad insindacabile giudizio del capogilda e degli ufficiali.",
     rule_10: "Motivi rilevanti di retrocessione ed espulsione sono, ad esempio: mancato accesso per oltre 7 giorni senza preavviso, violazione delle regole della Community, violazione delle regole imposte dal re, violazione di questo regolamento, comportamento inappropriato, indecoroso o comunque tale da danneggiare la reputazione dell'Alleanza.",
     rule_11: "Il capogilda è l'unico autorizzato a eseguire promozioni, retrocessioni ed espulsioni di giocatori. Questi può eventualmente delegare i suoi ufficiali.",
-    rule_12: "Le cariche degli ufficiali scadono la domenica pomeriggio. Le nomine sono ad insindacabile giudizio del capogilda",
+    rule_12: "Le cariche degli ufficiali scadono la domenica pomeriggio. Le nomine sono ad insindacabile giudizio del capogilda.",
     rule_13: "Per qualsiasi questione di rilievo, non già esaustivamente regolamentata, l'ultima decisione spetta al capogilda.",
 
     title_tips: "Metron - Consigli di gioco",
@@ -48,6 +49,18 @@ const translations = {
 
     title_drivers: "Metron - Cocchieri",
     heading_drivers: "Cocchieri",
+
+    title_tools: "Metron - Strumenti",
+    heading_tools: "Strumenti",
+    tools_inventory_heading: "Inventario risorse",
+    tools_inventory_text: "Inserisci le quantità possedute nelle tabelle qui sotto per calcolare al volo il totale di diamanti e acceleratori. I dati restano nella pagina corrente e non vengono salvati.",
+    tools_diamonds: "Diamanti",
+    tools_speedups: "Acceleratori",
+    tools_col_size: "Taglia",
+    tools_col_qty: "Quantità",
+    tools_col_value: "Valore",
+    tools_col_total: "Totale",
+    tools_reset: "Azzera valori",
 
     title_reserved: "Metron - Area riservata",
     heading_reserved: "Area riservata",
@@ -82,6 +95,7 @@ const translations = {
     nav_tips: "Game Tips",
     nav_experts: "Contributions from Our Experts",
     nav_drivers: "Coachmen",
+    nav_tools: "Tools",
     nav_comments: "Comments",
     nav_reserved: "Reserved Area",
     footer: "Metron Alliance © 2026",
@@ -126,6 +140,18 @@ const translations = {
     title_drivers: "Metron - Coachmen",
     heading_drivers: "Coachmen",
 
+    title_tools: "Metron - Tools",
+    heading_tools: "Tools",
+    tools_inventory_heading: "Resource Inventory",
+    tools_inventory_text: "Enter your quantities in the tables below to calculate total diamonds and speedups on the fly. Data stays on the current page and is not saved.",
+    tools_diamonds: "Diamonds",
+    tools_speedups: "Speedups",
+    tools_col_size: "Size",
+    tools_col_qty: "Quantity",
+    tools_col_value: "Value",
+    tools_col_total: "Total",
+    tools_reset: "Reset values",
+
     title_reserved: "Metron - Reserved Area",
     heading_reserved: "Reserved Area",
     reserved_intro: "Enter the alliance password to access reserved content.",
@@ -159,6 +185,7 @@ const translations = {
     nav_tips: "Consejos de juego",
     nav_experts: "Aportes de nuestros expertos",
     nav_drivers: "Cocheros",
+    nav_tools: "Herramientas",
     nav_comments: "Comentarios",
     nav_reserved: "Área reservada",
     footer: "Alianza Metron © 2026",
@@ -203,6 +230,18 @@ const translations = {
     title_drivers: "Metron - Cocheros",
     heading_drivers: "Cocheros",
 
+    title_tools: "Metron - Herramientas",
+    heading_tools: "Herramientas",
+    tools_inventory_heading: "Inventario de recursos",
+    tools_inventory_text: "Introduce las cantidades en las tablas de abajo para calcular al instante el total de diamantes y aceleradores. Los datos permanecen en la página actual y no se guardan.",
+    tools_diamonds: "Diamantes",
+    tools_speedups: "Aceleradores",
+    tools_col_size: "Tamaño",
+    tools_col_qty: "Cantidad",
+    tools_col_value: "Valor",
+    tools_col_total: "Total",
+    tools_reset: "Restablecer valores",
+
     title_reserved: "Metron - Área reservada",
     heading_reserved: "Área reservada",
     reserved_intro: "Introduce la contraseña de la alianza para acceder al contenido reservado.",
@@ -236,6 +275,7 @@ const translations = {
     nav_tips: "Conseils de jeu",
     nav_experts: "Contributions de nos experts",
     nav_drivers: "Cochers",
+    nav_tools: "Outils",
     nav_comments: "Commentaires",
     nav_reserved: "Espace réservé",
     footer: "Alliance Metron © 2026",
@@ -280,6 +320,18 @@ const translations = {
     title_drivers: "Metron - Cochers",
     heading_drivers: "Cochers",
 
+    title_tools: "Metron - Outils",
+    heading_tools: "Outils",
+    tools_inventory_heading: "Inventaire des ressources",
+    tools_inventory_text: "Saisissez vos quantités dans les tableaux ci-dessous pour calculer instantanément le total de diamants et d'accélérateurs. Les données restent sur la page actuelle et ne sont pas enregistrées.",
+    tools_diamonds: "Diamants",
+    tools_speedups: "Accélérateurs",
+    tools_col_size: "Taille",
+    tools_col_qty: "Quantité",
+    tools_col_value: "Valeur",
+    tools_col_total: "Total",
+    tools_reset: "Réinitialiser",
+
     title_reserved: "Metron - Espace réservé",
     heading_reserved: "Espace réservé",
     reserved_intro: "Saisissez le mot de passe de l'alliance pour accéder aux contenus réservés.",
@@ -313,6 +365,7 @@ const translations = {
     nav_tips: "Игровые советы",
     nav_experts: "Материалы наших экспертов",
     nav_drivers: "Кучера",
+    nav_tools: "Инструменты",
     nav_comments: "Комментарии",
     nav_reserved: "Закрытый раздел",
     footer: "Альянс Metron © 2026",
@@ -357,6 +410,18 @@ const translations = {
     title_drivers: "Metron - Кучера",
     heading_drivers: "Кучера",
 
+    title_tools: "Metron - Инструменты",
+    heading_tools: "Инструменты",
+    tools_inventory_heading: "Инвентарь ресурсов",
+    tools_inventory_text: "Введите количества в таблицах ниже, чтобы сразу рассчитать общее количество алмазов и ускорений. Данные остаются на текущей странице и не сохраняются.",
+    tools_diamonds: "Алмазы",
+    tools_speedups: "Ускорения",
+    tools_col_size: "Номинал",
+    tools_col_qty: "Количество",
+    tools_col_value: "Значение",
+    tools_col_total: "Итого",
+    tools_reset: "Сбросить значения",
+
     title_reserved: "Metron - Закрытый раздел",
     heading_reserved: "Закрытый раздел",
     reserved_intro: "Введите пароль альянса для доступа к закрытым материалам.",
@@ -390,6 +455,7 @@ const translations = {
     nav_tips: "Spieltipps",
     nav_experts: "Beiträge unserer Experten",
     nav_drivers: "Kutscher",
+    nav_tools: "Werkzeuge",
     nav_comments: "Kommentare",
     nav_reserved: "Geschützter Bereich",
     footer: "Bündnis Metron © 2026",
@@ -410,112 +476,4 @@ const translations = {
     rule_9: "Beförderungen, Degradierungen und Ausschlüsse liegen im unanfechtbaren Ermessen des Gildenleiters und der Offiziere.",
     rule_10: "Wichtige Gründe für Degradierung und Ausschluss sind zum Beispiel: mehr als 7 Tage Abwesenheit ohne Vorankündigung, Verstoß gegen die Community-Regeln, Verstoß gegen die Regeln des Königs, Verstoß gegen diese Regeln oder unangemessenes, unanständiges Verhalten, das dem Ruf des Bündnisses schaden kann.",
     rule_11: "Nur der Gildenleiter ist befugt, Beförderungen, Degradierungen und Ausschlüsse von Spielern vorzunehmen; er kann diese Befugnis gegebenenfalls an seine Offiziere delegieren.",
-    rule_12: "Die Ämter der Offiziere enden am Sonntagnachmittag. Ernennungen liegen im unanfechtbaren Ermessen des Gildenleiters.",
-    rule_13: "In allen wichtigen Angelegenheiten, die nicht bereits abschließend geregelt sind, liegt die letzte Entscheidung beim Gildenleiter.",
-
-    title_tips: "Metron - Spieltipps",
-    heading_tips: "Spieltipps",
-    tip_1: "baue dein Heiligtum und deine Gebäude ausgewogen aus: Wenn du etwas zu weit zurücklässt, musst du es später unter Zeitverlust nachholen",
-    tip_2: "versuche, Beschleuniger in der Anfangsphase zu sparen: Du wirst sie später brauchen, wenn die Bauzeiten sehr lang werden",
-    tip_3: "tritt sofort einem Bündnis bei, um schneller Ressourcen zu sammeln, besser vor Angriffen geschützt zu sein und von erfahreneren Spielern zu lernen",
-    tip_4: "nimm an so vielen Events wie möglich teil: So verdienst du wichtige Ressourcen. Verfolge besonders das Bündnisduell und den Überlebenskampf",
-    tip_5: "lerne schnell, Schilde einzusetzen: Du wirst sie brauchen ... und wie du sie brauchen wirst!",
-    tip_6: "wenn du viele Truppen heilst, teile sie in kleinere Gruppen auf, um die Hilfe deiner Verbündeten optimal zu nutzen",
-    tip_7: "sorge dafür, dass deine Helden und Truppen zügig vorankommen, um effektiv wetteifern zu können und Spaß zu haben",
-    tip_8: "lerne, Ministerien-Ämter zu nutzen, um dein Wachstum zu beschleunigen",
-    tip_9: "handle stets fair und loyal: Es ist ein Kriegsspiel, aber auch im Krieg gibt es einen Ehrenkodex",
-    tip_10: "vergiss nicht, Beziehungen zu deinen Gefährten, aber auch zu Gegnern aufzubauen; gib denen ein Like, die du schätzt",
-    tip_11: "spiele, spiele und spiele weiter: Je mehr du spielst, desto mehr Strategien lernst du und desto schneller wächst du",
-
-    title_experts: "Metron - Beiträge unserer Experten",
-    heading_experts: "Beiträge unserer Experten",
-    placeholder_experts: "Trage hier die Guides und Beiträge unserer Bündnisexperten ein...",
-
-    title_drivers: "Metron - Kutscher",
-    heading_drivers: "Kutscher",
-
-    title_reserved: "Metron - Geschützter Bereich",
-    heading_reserved: "Geschützter Bereich",
-    reserved_intro: "Gib das Bündnis-Passwort ein, um auf geschützte Inhalte zuzugreifen.",
-    label_password: "Passwort",
-    placeholder_password: "Passwort eingeben",
-    btn_unlock: "Anmelden",
-    btn_lock: "Bereich sperren",
-    wrong_password: "Ungültiges Passwort. Bitte erneut versuchen.",
-    reserved_welcome: "Zugriff freigeschaltet. Wähle einen geschützten Bereich:",
-    link_points: "Wann Punkte sammeln",
-
-    title_points: "Metron - Wann Punkte sammeln",
-    heading_points: "Wann Punkte sammeln",
-    points_p1: "Das Sammeln von Punkten gliedert sich in zwei Zyklen: das wöchentliche Bündnisduell und den Überlebenskampf über 20 Stunden, wobei ein Teil der benötigten Ressourcen gemeinsam genutzt wird. Das bedeutet, dass durch den Einsatz einer einzigen Ressource (z. B. Antitoxin) zum richtigen Zeitpunkt Punkte für beide erzielt werden können.",
-    points_p2: "Durch die Planung der Aktivitäten lassen sich Ressourcen optimieren und mehr Belohnungen gewinnen.",
-
-    title_comments: "Metron - Kommentare",
-    heading_comments: "Kommentare",
-    label_author: "Nickname",
-    placeholder_author: "Dein Nickname",
-    label_comment: "Nachricht",
-    placeholder_comment: "Schreibe einen Kommentar für das Bündnis...",
-    btn_post_comment: "Kommentar veröffentlichen",
-    no_comments: "Noch keine Kommentare vorhanden.",
-    error_comment_fields: "Bitte fülle sowohl Nickname als auch Nachricht aus."
-  }
-};
-
-function centerActiveNavLink() {
-  const navbar = document.querySelector(".navbar");
-  const activeLink = document.querySelector(".navbar a.active");
-  if (!navbar || !activeLink) return;
-
-  const targetScrollLeft =
-    activeLink.offsetLeft - navbar.clientWidth / 2 + activeLink.offsetWidth / 2;
-
-  navbar.scrollTo({
-    left: Math.max(0, targetScrollLeft),
-    behavior: "auto"
-  });
-}
-
-function setLanguage(lang) {
-  if (!translations[lang]) lang = "it";
-  try {
-    localStorage.setItem("metron_lang", lang);
-  } catch (e) {}
-  document.documentElement.lang = lang;
-
-  document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.getAttribute("data-i18n");
-    if (translations[lang][key]) {
-      el.textContent = translations[lang][key];
-    }
-  });
-
-  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
-    const key = el.getAttribute("data-i18n-placeholder");
-    if (translations[lang][key]) {
-      el.setAttribute("placeholder", translations[lang][key]);
-    }
-  });
-
-  document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
-  });
-
-  centerActiveNavLink();
-}
-
-document.addEventListener("DOMContentLoaded", () => {
-  let savedLang = "it";
-  try {
-    savedLang = localStorage.getItem("metron_lang") || "it";
-  } catch (e) {}
-  setLanguage(savedLang);
-
-  document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      setLanguage(btn.getAttribute("data-lang"));
-    });
-  });
-
-  window.addEventListener("load", centerActiveNavLink);
-});
+    rule_12: "Die Ämter der Offiziere enden am Sonnt

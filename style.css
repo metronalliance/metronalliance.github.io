@@ -593,3 +593,13 @@ footer {
   color: #e5be67;
   text-align: center;
 }
+
+/* Solo su mobile: sposta il copyright a sinistra per evitare sovrapposizioni con "edited by Morpheus" */
+@media (max-width: 767px) {
+  footer {
+    width: 100%;
+    text-align: left;
+    padding-left: 16px;
+    padding-right: 125px;
+  }
+}
