@@ -11,12 +11,12 @@ const translations = {
     footer: "Alleanza Metron © 2026",
 
     title_home: "Metron - Home",
-    hero_motto: "non siamo l'alleanza più forte,\nma quella a cui vuoi appartenere",
+    hero_motto: "non siamo l'alleanza più forte,\nma quella a cui vorresti appartenere",
 
     title_rules: "Metron - Regolamento dell'alleanza",
     heading_rules: "Regolamento dell'alleanza",
-    rule_1: "Tutti i giocatori devono essere riconoscibili con un nickname leggibile. Coloro che entrano con la sequenza alfanumerica attribuita dal sistema dovranno modificarla nel più breve tempo possibile.",
-    rule_2: "Tutti i giocatori sono tenuti, nel limite delle loro possibilità, a contribuire alla crescita dell'alleanza.",
+    rule_2: "Tutti i giocatori devono essere riconoscibili con un nickname leggibile. Coloro che entrano con la sequenza alfanumerica attribuita dal sistema dovranno modificarla nel più breve tempo possibile.",
+    rule_1: "Tutti i giocatori sono tenuti, nel limite delle loro possibilità, a contribuire alla crescita dell'alleanza.",
     rule_3: "L'alleanza ha come scopo principale il divertimento di tutti: non sono pertanto tollerati insulti e mancanze di rispetto di nessun tipo.",
     rule_4: "Sono proibiti discorsi politici, religiosi e raziali, nonché qualsiasi tipo di comunicazione a scopo commerciale.",
     rule_5: "È vietato il turpiloquio, le bestemmie e qualsiasi espressione che possa disturbare la sensibilità di altri giocatori, soprattutto minorenni.",
@@ -476,4 +476,130 @@ const translations = {
     rule_9: "Beförderungen, Degradierungen und Ausschlüsse liegen im unanfechtbaren Ermessen des Gildenleiters und der Offiziere.",
     rule_10: "Wichtige Gründe für Degradierung und Ausschluss sind zum Beispiel: mehr als 7 Tage Abwesenheit ohne Vorankündigung, Verstoß gegen die Community-Regeln, Verstoß gegen die Regeln des Königs, Verstoß gegen diese Regeln oder unangemessenes, unanständiges Verhalten, das dem Ruf des Bündnisses schaden kann.",
     rule_11: "Nur der Gildenleiter ist befugt, Beförderungen, Degradierungen und Ausschlüsse von Spielern vorzunehmen; er kann diese Befugnis gegebenenfalls an seine Offiziere delegieren.",
-    rule_12: "Die Ämter der Offiziere enden am Sonnt
+    rule_12: "Die Ämter der Offiziere enden am Sonntagnachmittag. Ernennungen liegen im unanfechtbaren Ermessen des Gildenleiters.",
+    rule_13: "Bei allen wichtigen Fragen, die nicht bereits abschließend geregelt sind, liegt die letzte Entscheidung beim Gildenleiter.",
+
+    title_tips: "Metron - Spieltipps",
+    heading_tips: "Spieltipps",
+    tip_1: "baue dein Heiligtum und deine Gebäude ausgewogen aus: Wenn du etwas zu weit zurücklässt, musst du es später unter Zeitverlust aufholen",
+    tip_2: "versuche, Beschleuniger in den frühen Spielphasen zu sparen: Du wirst sie später brauchen, wenn die Zeiten sehr lang werden",
+    tip_3: "tritt sofort einem Bündnis bei, um schneller Ressourcen zu sammeln, besser vor Angriffen geschützt zu sein und von erfahrenen Spielern zu lernen",
+    tip_4: "nimm an so vielen Events wie möglich teil: So verdienst du wichtige Ressourcen. Folge insbesondere dem Bündnisduell und dem Überlebenskampf",
+    tip_5: "lerne schnell, Schilde einzusetzen: Du wirst sie brauchen... und wie du sie brauchen wirst!",
+    tip_6: "wenn du viele Truppen heilst, teile sie in kleinere Gruppen auf, um die Hilfe deiner Verbündeten optimal zu nutzen",
+    tip_7: "bringe deine Helden und Truppen zügig voran, um effektiv mitzuhalten und Spaß zu haben",
+    tip_8: "lerne, Ministerposten zu nutzen, um dein Wachstum zu beschleunigen",
+    tip_9: "sei stets fair und loyal: Es ist ein Kriegsspiel, aber auch im Krieg gibt es einen Ehrenkodex",
+    tip_10: "vergiss nicht, Beziehungen zu deinen Verbündeten, aber auch zu Gegnern aufzubauen; gib Spielern, die du schätzt, ein Like",
+    tip_11: "spiele, spiele und spiele weiter: Je mehr du spielst, desto mehr Strategien lernst du und desto schneller wächst du",
+
+    title_experts: "Metron - Beiträge unserer Experten",
+    heading_experts: "Beiträge unserer Experten",
+    placeholder_experts: "Trage hier Anleitungen und Beiträge unserer Bündnis-Experten ein...",
+
+    title_drivers: "Metron - Kutscher",
+    heading_drivers: "Kutscher",
+
+    title_tools: "Metron - Werkzeuge",
+    heading_tools: "Werkzeuge",
+    tools_inventory_heading: "Ressourceninventar",
+    tools_inventory_text: "Gib deine Mengen in den Tabellen unten ein, um Diamanten und Beschleuniger sofort zu berechnen. Die Daten bleiben auf der aktuellen Seite und werden nicht gespeichert.",
+    tools_diamonds: "Diamanten",
+    tools_speedups: "Beschleuniger",
+    tools_col_size: "Größe",
+    tools_col_qty: "Menge",
+    tools_col_value: "Wert",
+    tools_col_total: "Gesamt",
+    tools_reset: "Werte zurücksetzen",
+
+    title_reserved: "Metron - Geschützter Bereich",
+    heading_reserved: "Geschützter Bereich",
+    reserved_intro: "Gib das Bündnis-Passwort ein, um auf geschützte Inhalte zuzugreifen.",
+    label_password: "Passwort",
+    placeholder_password: "Passwort eingeben",
+    btn_unlock: "Betreten",
+    btn_lock: "Bereich sperren",
+    wrong_password: "Ungültiges Passwort. Bitte versuche es erneut.",
+    reserved_welcome: "Zugriff freigeschaltet. Wähle einen geschützten Bereich:",
+    link_points: "Wann Punkte sammeln",
+
+    title_points: "Metron - Wann Punkte sammeln",
+    heading_points: "Wann Punkte sammeln",
+    points_p1: "Das Sammeln von Punkten läuft über zwei Zyklen, das wöchentliche Bündnisduell und den Überlebenskampf über 20 Stunden, wobei ein Teil der benötigten Ressourcen geteilt wird. Das bedeutet, dass du durch den Einsatz einer einzigen Ressource (z. B. Antitoxin) zum richtigen Zeitpunkt Punkte für beide erzielen kannst.",
+    points_p2: "Die Planung deiner Aktivitäten ermöglicht es so, Ressourcen zu optimieren und mehr Belohnungen zu erhalten.",
+
+    title_comments: "Metron - Kommentare",
+    heading_comments: "Kommentare",
+    label_author: "Spitzname",
+    placeholder_author: "Dein Spitzname",
+    label_comment: "Nachricht",
+    placeholder_comment: "Schreibe einen Kommentar für das Bündnis...",
+    btn_post_comment: "Kommentar veröffentlichen",
+    no_comments: "Derzeit sind keine Kommentare vorhanden.",
+    error_comment_fields: "Bitte fülle sowohl Spitzname als auch Nachricht aus."
+  }
+};
+
+const STORAGE_KEY = "metron_lang";
+const DEFAULT_LANG = "it";
+
+function getSupportedLang(lang) {
+  return Object.prototype.hasOwnProperty.call(translations, lang) ? lang : DEFAULT_LANG;
+}
+
+function applyLanguage(lang) {
+  const activeLang = getSupportedLang(lang);
+  const dict = translations[activeLang];
+
+  document.documentElement.lang = activeLang;
+  localStorage.setItem(STORAGE_KEY, activeLang);
+
+  // Aggiorna tutti gli elementi con data-i18n
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (!Object.prototype.hasOwnProperty.call(dict, key)) return;
+
+    const value = dict[key];
+
+    if (el.tagName === "TITLE") {
+      document.title = value;
+      el.textContent = value;
+    } else if (el.tagName === "INPUT" || el.tagName === "TEXTAREA") {
+      if (el.hasAttribute("placeholder")) {
+        el.placeholder = value;
+      } else {
+        el.value = value;
+      }
+    } else {
+      el.textContent = value;
+    }
+  });
+
+  // Aggiorna eventuali placeholder dedicati tramite data-i18n-placeholder
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-placeholder");
+    if (Object.prototype.hasOwnProperty.call(dict, key)) {
+      el.placeholder = dict[key];
+    }
+  });
+
+  // Aggiorna stato attivo dei pulsanti lingua
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    const btnLang = btn.getAttribute("data-lang");
+    btn.classList.toggle("active", btnLang === activeLang);
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  const savedLang = localStorage.getItem(STORAGE_KEY);
+  const initialLang = getSupportedLang(savedLang || document.documentElement.lang || DEFAULT_LANG);
+
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const selectedLang = btn.getAttribute("data-lang");
+      applyLanguage(selectedLang);
+    });
+  });
+
+  applyLanguage(initialLang);
+});
