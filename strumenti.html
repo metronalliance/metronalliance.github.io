@@ -51,6 +51,11 @@
       padding: 20px;
     }
 
+    .tool-card-full {
+      max-width: 960px;
+      margin: 22px auto 0 auto;
+    }
+
     .tool-card-header {
       display: flex;
       justify-content: space-between;
@@ -121,6 +126,68 @@
     .tool-qty-input:focus {
       outline: none;
       border-color: #d4af37;
+    }
+
+    .building-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 14px;
+      align-items: end;
+    }
+
+    .building-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .building-field label {
+      font-family: 'Cinzel', 'Cormorant Garamond', serif;
+      color: #e5be67;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .building-input {
+      width: 100%;
+      box-sizing: border-box;
+      background: rgba(18, 16, 15, 0.9);
+      border: 1px solid #7a5c32;
+      border-radius: 4px;
+      padding: 8px 10px;
+      color: #e8e2d5;
+      font-family: 'Lora', 'Cormorant Garamond', Georgia, serif;
+      font-size: 0.98rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .building-input:focus {
+      outline: none;
+      border-color: #d4af37;
+    }
+
+    .building-input[readonly] {
+      background: rgba(18, 16, 15, 0.6);
+      color: #cfc7b4;
+      cursor: default;
+    }
+
+    .building-result {
+      background: rgba(139, 26, 26, 0.75);
+      border: 1px solid #d4af37;
+      border-radius: 4px;
+      padding: 8px 10px;
+      color: #fff5d6;
+      font-family: 'Cinzel', 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      min-height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
     }
 
     .tool-actions {
@@ -210,6 +277,40 @@
         </section>
       </div>
 
+      <!-- NUOVA SEZIONE CALCOLO TERMINE EDIFICIO -->
+      <section class="tool-card tool-card-full">
+        <div class="tool-card-header">
+          <h2 class="tool-card-title" data-i18n="tools_building_heading">Quanto manca a completare il mio edificio?</h2>
+        </div>
+
+        <div class="building-row">
+          <div class="building-field">
+            <label for="orario-attuale" data-i18n="tools_current_time">Orario attuale</label>
+            <input type="text" id="orario-attuale" class="building-input" readonly>
+          </div>
+
+          <div class="building-field">
+            <label for="ed-giorni" data-i18n="tools_days">Giorni</label>
+            <input type="number" id="ed-giorni" class="building-input building-time-input" min="0" value="0" oninput="aggiornaTermineEdificio()">
+          </div>
+
+          <div class="building-field">
+            <label for="ed-ore" data-i18n="tools_hours">Ore</label>
+            <input type="number" id="ed-ore" class="building-input building-time-input" min="0" value="0" oninput="aggiornaTermineEdificio()">
+          </div>
+
+          <div class="building-field">
+            <label for="ed-minuti" data-i18n="tools_minutes">Minuti</label>
+            <input type="number" id="ed-minuti" class="building-input building-time-input" min="0" value="0" oninput="aggiornaTermineEdificio()">
+          </div>
+
+          <div class="building-field">
+            <label data-i18n="tools_expected_end">Termine atteso</label>
+            <div id="termine-atteso" class="building-result">--/-- --:--</div>
+          </div>
+        </div>
+      </section>
+
       <div class="tool-actions">
         <button type="button" class="btn-secondary" onclick="azzeraCalcolatore()" data-i18n="tools_reset">Azzera valori</button>
       </div>
@@ -239,6 +340,35 @@
       return `${giorni} g : ${ore} h : ${minuti} min`;
     }
 
+    function pad2(n) {
+      return String(n).padStart(2, "0");
+    }
+
+    function formattaDataOra(date) {
+      return `${pad2(date.getDate())}/${pad2(date.getMonth() + 1)} ${pad2(date.getHours())}:${pad2(date.getMinutes())}`;
+    }
+
+    function aggiornaTermineEdificio() {
+      const adesso = new Date();
+      const elAttuale = document.getElementById("orario-attuale");
+      const elTermine = document.getElementById("termine-atteso");
+
+      if (elAttuale) {
+        elAttuale.value = formattaDataOra(adesso);
+      }
+
+      const giorni = Math.max(0, parseInt(document.getElementById("ed-giorni")?.value, 10) || 0);
+      const ore = Math.max(0, parseInt(document.getElementById("ed-ore")?.value, 10) || 0);
+      const minuti = Math.max(0, parseInt(document.getElementById("ed-minuti")?.value, 10) || 0);
+
+      const msDaSommare = ((giorni * 1440) + (ore * 60) + minuti) * 60000;
+      const dataFine = new Date(adesso.getTime() + msDaSommare);
+
+      if (elTermine) {
+        elTermine.textContent = formattaDataOra(dataFine);
+      }
+    }
+
     function ricalcolaTutto() {
       let sommaDiamanti = 0;
       document.querySelectorAll(".qty-diamanti").forEach((input) => {
@@ -265,10 +395,11 @@
     }
 
     function azzeraCalcolatore() {
-      document.querySelectorAll(".tool-qty-input").forEach((input) => {
+      document.querySelectorAll(".tool-qty-input, .building-time-input").forEach((input) => {
         input.value = 0;
       });
       ricalcolaTutto();
+      aggiornaTermineEdificio();
     }
 
     document.addEventListener("DOMContentLoaded", () => {
@@ -295,6 +426,8 @@
       });
 
       ricalcolaTutto();
+      aggiornaTermineEdificio();
+      setInterval(aggiornaTermineEdificio, 30000);
     });
   </script>
 </body>
