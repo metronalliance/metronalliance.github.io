@@ -1,18 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://metronalliance.github.io.github.io/metronalliance/index.html</loc>
+    <loc>https://metronalliance.github.io/metronalliance/index.html</loc>
   </url>
   <url>
-    <loc>https://metronalliance.github.io.github.io/metronalliance/regolamento.html</loc>
+    <loc>https://metronalliance.github.io/metronalliance/regolamento.html</loc>
   </url>
   <url>
-    <loc>https://metronalliance.github.io.github.io/metronalliance/cocchieri.html</loc>
+    <loc>https://metronalliance.github.io/metronalliance/cocchieri.html</loc>
   </url>
   <url>
-    <loc>https://metronalliance.github.io.github.io/metronalliance/consigli.html</loc>
+    <loc>https://metronalliance.github.io/metronalliance/consigli.html</loc>
   </url>
   <url>
-    <loc>https://metronalliance.github.io.github.io/metronalliance/esperti.html</loc>
+    <loc>https://metronalliance.github.io/metronalliance/esperti.html</loc>
+  </url>
+  <url>
+    <loc>https://metronalliance.github.io/metronalliance/strumenti.html</loc>
+  </url>
+  <url>
+    <loc>https://metronalliance.github.io/metronalliance/riservata.html</loc>
   </url>
 </urlset>
