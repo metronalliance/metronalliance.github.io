@@ -604,37 +604,44 @@ footer {
   }
 }
 
-.home-layout {
-  display: flex;
-  gap: 20px;
-  align-items: flex-start;
+.home-resources {
+  margin-top: 80px;
+  padding: 6px 12px;
+  background: none;
+  border: none;
+  box-shadow: none;
+  text-align: center;
+  font-size: 0.82rem;
 }
 
-.home-layout .content-box {
-  flex: 1;
-}
-
-.sidebar-box {
-  width: 260px;
-  flex-shrink: 0;
-  padding: 16px;
+.home-resources-title {
+  margin: 0 0 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  opacity: 0.85;
 }
 
 .external-links {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
 }
 
-.external-links li + li {
-  margin-top: 10px;
+.external-links a {
+  color: #bae6fd;
+  font-size: 0.82rem;
+  text-decoration: none;
 }
 
-@media (max-width: 768px) {
-  .home-layout {
-    flex-direction: column;
-  }
-  .sidebar-box {
-    width: 100%;
-  }
+.external-links a:hover,
+.external-links a:focus-visible {
+  color: #f0f9ff;
+  text-decoration: underline;
 }
