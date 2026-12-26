@@ -18,7 +18,7 @@ const translations = {
     rule_1: "Tutti i giocatori sono tenuti, nel limite delle loro possibilità, a contribuire alla crescita dell'alleanza.",
     rule_2: "Tutti i giocatori devono essere riconoscibili con un nickname leggibile. Coloro che entrano con la sequenza alfanumerica attribuita dal sistema dovranno modificarla nel più breve tempo possibile.",
     rule_3: "L'alleanza ha come scopo principale il divertimento di tutti: non sono pertanto tollerati insulti e mancanze di rispetto di nessun tipo.",
-    rule_4: "Sono proibiti discorsi politici, religiosi e raziali, nonché qualsiasi tipo di comunicazione a scopo commerciale.",
+    rule_4: "Sono proibiti discorsi politici, religiosi e razziali, nonché qualsiasi tipo di comunicazione a scopo commerciale.",
     rule_5: "È vietato il turpiloquio, le bestemmie e qualsiasi espressione che possa disturbare la sensibilità di altri giocatori, soprattutto minorenni.",
     rule_6: "I nuovi entrati sono invitati a salutare ed, eventualmente, a indicare da quale nazione provengano, se non italiani.",
     rule_7: "I giocatori devono rispondere nel minor tempo possibile ai messaggi indirizzati loro dal capogilda e dagli ufficiali, quanto meno riferendo in merito alla ricezione e alla comprensione del messaggio.",
