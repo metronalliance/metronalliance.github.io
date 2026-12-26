@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /riservata.html
 
-Sitemap: https://metronalliance.github.io.github.io/metronalliance/sitemap.xml
+Sitemap: https://metronalliance.github.io/metronalliance/sitemap.xml

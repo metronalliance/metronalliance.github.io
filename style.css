@@ -603,3 +603,38 @@ footer {
     padding-right: 125px;
   }
 }
+
+.home-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.home-layout .content-box {
+  flex: 1;
+}
+
+.sidebar-box {
+  width: 260px;
+  flex-shrink: 0;
+  padding: 16px;
+}
+
+.external-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.external-links li + li {
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .home-layout {
+    flex-direction: column;
+  }
+  .sidebar-box {
+    width: 100%;
+  }
+}

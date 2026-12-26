@@ -9,15 +9,16 @@ const translations = {
     nav_comments: "Commenti",
     nav_reserved: "Area riservata",
     footer: "Alleanza Metron © 2026",
+    links_heading: "Risorse Last Asylum",
 
     title_home: "Metron - Home",
     hero_motto: "non siamo l'alleanza più forte,\nma quella a cui vorresti appartenere",
 
     title_rules: "Metron - Regolamento dell'alleanza",
     heading_rules: "Regolamento dell'alleanza",
-    rule_1: "Tutti i giocatori sono tenuti, nel limite delle loro possibilità, a contribuire alla crescita dell'alleanza.",
+    rule_1: "Tutti i giocatori sono tenuti, nel limite delle loro possibilità, a contribuire alla crescita dell'Alleanza.",
     rule_2: "Tutti i giocatori devono essere riconoscibili con un nickname leggibile. Coloro che entrano con la sequenza alfanumerica attribuita dal sistema dovranno modificarla nel più breve tempo possibile.",
-    rule_3: "L'alleanza ha come scopo principale il divertimento di tutti: non sono pertanto tollerati insulti e mancanze di rispetto di nessun tipo.",
+    rule_3: "L'Alleanza ha come scopo principale il divertimento di tutti: non sono pertanto tollerati insulti e mancanze di rispetto di nessun tipo.",
     rule_4: "Sono proibiti discorsi politici, religiosi e razziali, nonché qualsiasi tipo di comunicazione a scopo commerciale.",
     rule_5: "È vietato il turpiloquio, le bestemmie e qualsiasi espressione che possa disturbare la sensibilità di altri giocatori, soprattutto minorenni.",
     rule_6: "I nuovi entrati sono invitati a salutare ed, eventualmente, a indicare da quale nazione provengano, se non italiani.",
@@ -26,8 +27,9 @@ const translations = {
     rule_9: "Promozioni, retrocessioni ed espulsioni sono ad insindacabile giudizio del capogilda e degli ufficiali.",
     rule_10: "Motivi rilevanti di retrocessione ed espulsione sono, ad esempio: mancato accesso per oltre 7 giorni senza preavviso, violazione delle regole della Community, violazione delle regole imposte dal re, violazione di questo regolamento, comportamento inappropriato, indecoroso o comunque tale da danneggiare la reputazione dell'Alleanza.",
     rule_11: "Il capogilda è l'unico autorizzato a eseguire promozioni, retrocessioni ed espulsioni di giocatori. Questi può eventualmente delegare i suoi ufficiali.",
-    rule_12: "Le cariche degli ufficiali scadono la domenica pomeriggio. Le nomine sono ad insindacabile giudizio del capogilda.",
-    rule_13: "Per qualsiasi questione di rilievo, non già esaustivamente regolamentata, l'ultima decisione spetta al capogilda.",
+    rule_12: "L'Alleanza non sostiene e non tutela qualsiasi innosservanza al regolamento del server che un giocatore abbia commesso, anche prima di entrarvi.",
+    rule_13: "Le cariche degli ufficiali scadono la domenica pomeriggio. Le nomine sono ad insindacabile giudizio del capogilda.",
+    rule_14: "Per qualsiasi questione di rilievo, non già esaustivamente regolamentata, l'ultima decisione spetta al capogilda.",
 
     title_tips: "Metron - Consigli di gioco",
     heading_tips: "Consigli di gioco",
@@ -106,6 +108,7 @@ const translations = {
     nav_comments: "Comments",
     nav_reserved: "Reserved Area",
     footer: "Metron Alliance © 2026",
+    links_heading: "Last Asylum Resources",
 
     title_home: "Metron - Home",
     hero_motto: "We are not the strongest alliance,\nbut the one you want to belong to",
@@ -123,8 +126,9 @@ const translations = {
     rule_9: "Promotions, demotions, and expulsions are at the sole discretion of the guild leader and officers.",
     rule_10: "Significant grounds for demotion and expulsion include, for example: being offline for more than 7 days without notice, violating Community rules, violating the king's rules, violating these rules, or inappropriate, indecent behavior that may harm the alliance's reputation.",
     rule_11: "The guild leader is the only one authorized to carry out player promotions, demotions, and expulsions, and may delegate their officers.",
-    rule_12: "Officer roles expire on Sunday afternoon. Appointments are at the sole discretion of the guild leader.",
-    rule_13: "For any major issue not already exhaustively settled by these rules, the final decision rests with the guild leader.",
+    rule_12: "The Alliance does not support or protect any violation of the server rules committed by a player, even before joining.",
+    rule_13: "Officer roles expire on Sunday afternoon. Appointments are at the sole discretion of the guild leader.",
+    rule_14: "For any major issue not already exhaustively settled by these rules, the final decision rests with the guild leader.",
 
     title_tips: "Metron - Game Tips",
     heading_tips: "Game Tips",
@@ -203,6 +207,7 @@ const translations = {
     nav_comments: "Comentarios",
     nav_reserved: "Área reservada",
     footer: "Alianza Metron © 2026",
+    links_heading: "Recursos de Last Asylum",
 
     title_home: "Metron - Inicio",
     hero_motto: "No somos la alianza más fuerte,\nsino aquella a la que quieres pertenecer",
@@ -220,8 +225,9 @@ const translations = {
     rule_9: "Los ascensos, descensos y expulsiones quedan a criterio inapelable del líder del gremio y los oficiales.",
     rule_10: "Son motivos relevantes de descenso y expulsión, por ejemplo: no conectarse durante más de 7 días sin previo aviso, infringir las normas de la Comunidad, infringir las normas impuestas por el rey, infringir este reglamento o tener una conducta inapropiada, indecorosa o perjudicial para la reputación de la Alianza.",
     rule_11: "El líder del gremio es el único autorizado para realizar ascensos, descensos y expulsiones de jugadores, pudiendo delegar eventualmente en sus oficiales.",
-    rule_12: "Los cargos de los oficiales caducan el domingo por la tarde. Los nombramientos quedan a criterio inapelable del líder del gremio.",
-    rule_13: "Ante cualquier asunto importante no regulado de forma exhaustiva, la última decisión corresponde al líder del gremio.",
+    rule_12: "La Alianza no respalda ni protege ninguna infracción de las normas del servidor cometida por un jugador, incluso antes de unirse.",
+    rule_13: "Los cargos de los oficiales caducan el domingo por la tarde. Los nombramientos quedan a criterio inapelable del líder del gremio.",
+    rule_14: "Ante cualquier asunto importante no regulado de forma exhaustiva, la última decisión corresponde al líder del gremio.",
 
     title_tips: "Metron - Consejos de juego",
     heading_tips: "Consejos de juego",
@@ -300,6 +306,7 @@ const translations = {
     nav_comments: "Commentaires",
     nav_reserved: "Espace réservé",
     footer: "Alliance Metron © 2026",
+    links_heading: "Ressources Last Asylum",
 
     title_home: "Metron - Accueil",
     hero_motto: "Nous ne sommes pas l'alliance la plus forte,\nmais celle à laquelle tu veux appartenir",
@@ -317,8 +324,9 @@ const translations = {
     rule_9: "Les promotions, rétrogradations et exclusions relèvent du jugement sans appel du chef de guilde et des officiers.",
     rule_10: "Constituent notamment des motifs importants de rétrogradation et d'exclusion : une absence de connexion de plus de 7 jours sans préavis, la violation des règles de la Communauté, le non-respect des règles imposées par le roi, la violation du présent règlement ou tout comportement inapproprié, indécent ou de nature à nuire à la réputation de l'Alliance.",
     rule_11: "Le chef de guilde est seul autorisé à procéder aux promotions, rétrogradations et exclusions de joueurs. Il peut éventuellement déléguer à ses officiers.",
-    rule_12: "Les fonctions des officiers expirent le dimanche après-midi. Les nominations relèvent du jugement sans appel du chef de guilde.",
-    rule_13: "Pour toute question importante non réglée de manière exhaustive, la décision finale appartient au chef de guilde.",
+    rule_12: "L'Alliance ne soutient ni ne protège aucune infraction au règlement du serveur commise par un joueur, y compris avant son arrivée.",
+    rule_13: "Les fonctions des officiers expirent le dimanche après-midi. Les nominations relèvent du jugement sans appel du chef de guilde.",
+    rule_14: "Pour toute question importante non réglée de manière exhaustive, la décision finale appartient au chef de guilde.",
 
     title_tips: "Metron - Conseils de jeu",
     heading_tips: "Conseils de jeu",
@@ -397,6 +405,7 @@ const translations = {
     nav_comments: "Комментарии",
     nav_reserved: "Закрытый раздел",
     footer: "Альянс Metron © 2026",
+    links_heading: "Ресурсы Last Asylum",
 
     title_home: "Metron - Главная",
     hero_motto: "Мы не самый сильный альянс,\nно тот, к которому ты хочешь принадлежать",
@@ -414,8 +423,9 @@ const translations = {
     rule_9: "Повышения, понижения в должности и исключения принимаются по окончательному решению главы гильдии и офицеров.",
     rule_10: "Вескими причинами для понижения и исключения являются, например: отсутствие в игре более 7 дней без предупреждения, нарушение правил Сообщества, нарушение правил короля, нарушение данного регламента, а также неподобающее или непристойное поведение, способное навредить репутации Альянса.",
     rule_11: "Только глава гильдии уполномочен производить повышения, понижения и исключения игроков. Он может при необходимости делегировать эти полномочия офицерам.",
-    rule_12: "Полномочия офицеров истекают в воскресенье днём. Назначения принимаются по окончательному решению главы гильдии.",
-    rule_13: "По любым важным вопросам, не урегулированным исчерпывающе, окончательное решение остаётся за главой гильдии.",
+    rule_12: "Альянс не поддерживает и не покрывает любые нарушения правил сервера, совершённые игроком, в том числе до вступления.",
+    rule_13: "Полномочия офицеров истекают в воскресенье днём. Назначения принимаются по окончательному решению главы гильдии.",
+    rule_14: "По любым важным вопросам, не урегулированным исчерпывающе, окончательное решение остаётся за главой гильдии.",
 
     title_tips: "Metron - Игровые советы",
     heading_tips: "Игровые советы",
@@ -494,6 +504,7 @@ const translations = {
     nav_comments: "Kommentare",
     nav_reserved: "Geschützter Bereich",
     footer: "Bündnis Metron © 2026",
+    links_heading: "Last-Asylum-Ressourcen",
 
     title_home: "Metron - Startseite",
     hero_motto: "Wir sind nicht das stärkste Bündnis,\nsondern das, zu dem du gehören möchtest",
@@ -511,8 +522,9 @@ const translations = {
     rule_9: "Beförderungen, Degradierungen und Ausschlüsse liegen im unanfechtbaren Ermessen des Gildenleiters und der Offiziere.",
     rule_10: "Wichtige Gründe für Degradierung und Ausschluss sind zum Beispiel: mehr als 7 Tage Abwesenheit ohne Vorankündigung, Verstoß gegen die Community-Regeln, Verstoß gegen die Regeln des Königs, Verstoß gegen diese Regeln oder unangemessenes, unanständiges Verhalten, das dem Ruf des Bündnisses schaden kann.",
     rule_11: "Nur der Gildenleiter ist befugt, Beförderungen, Degradierungen und Ausschlüsse von Spielern vorzunehmen; er kann diese Befugnis gegebenenfalls an seine Offiziere delegieren.",
-    rule_12: "Die Ämter der Offiziere enden am Sonntagnachmittag. Ernennungen liegen im unanfechtbaren Ermessen des Gildenleiters.",
-    rule_13: "Bei allen wichtigen Fragen, die nicht bereits abschließend geregelt sind, liegt die letzte Entscheidung beim Gildenleiter.",
+    rule_12: "Das Bündnis unterstützt oder schützt keine Verstöße gegen die Serverregeln, die ein Spieler begangen hat – auch nicht vor dem Beitritt.",
+    rule_13: "Die Ämter der Offiziere enden am Sonntagnachmittag. Ernennungen liegen im unanfechtbaren Ermessen des Gildenleiters.",
+    rule_14: "Bei allen wichtigen Fragen, die nicht bereits abschließend geregelt sind, liegt die letzte Entscheidung beim Gildenleiter.",
 
     title_tips: "Metron - Spieltipps",
     heading_tips: "Spieltipps",
@@ -596,7 +608,6 @@ function applyLanguage(lang) {
   document.documentElement.lang = activeLang;
   localStorage.setItem(STORAGE_KEY, activeLang);
 
-  // Aggiorna tutti gli elementi con data-i18n
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (!Object.prototype.hasOwnProperty.call(dict, key)) return;
@@ -617,7 +628,6 @@ function applyLanguage(lang) {
     }
   });
 
-  // Aggiorna eventuali placeholder dedicati tramite data-i18n-placeholder
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
     const key = el.getAttribute("data-i18n-placeholder");
     if (Object.prototype.hasOwnProperty.call(dict, key)) {
@@ -625,7 +635,6 @@ function applyLanguage(lang) {
     }
   });
 
-  // Aggiorna stato attivo dei pulsanti lingua
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     const btnLang = btn.getAttribute("data-lang");
     btn.classList.toggle("active", btnLang === activeLang);
